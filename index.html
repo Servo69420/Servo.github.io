@@ -1,83 +1,776 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="lt">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="Adomas Šablovski">
-  <meta name="description" content="Adomas Šablovski CV puslapis. Dirbtinio intelekto sistemų studentas Lietuvoje. Studijos, įgūdžiai ir profesiniai interesai.">
-  <meta name="theme-color" content="#214cdf">
-  <title>Mano CV</title>
-  <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
-  <link rel="stylesheet" href="assets/css/cv.css">
-  <!-- Adapted from FolioOne by BootstrapMade: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/ -->
-  <script src="assets/js/cv.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Pereiti prie turinio</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#pradzia" aria-label="Adomas Šablovski – pradžia"><span class="brand-mark">AŠ<span>.</span></span><span>Adomas Šablovski</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Atidaryti meniu"><i class="bi bi-list" aria-hidden="true"></i></button>
-      <nav id="navigation" aria-label="Pagrindinė navigacija">
-        <a href="#pradzia" class="active" aria-current="location">Pradžia</a>
-        <a href="#apie">Apie mane</a>
-        <a href="#studijos">Studijos</a>
-        <a href="#igudziai">Įgūdžiai</a>
-        <button class="print-button" type="button"><i class="bi bi-download" aria-hidden="true"></i> Išsaugoti CV</button>
-      </nav>
-    </div>
-  </header>
-  <main id="main">
-    <section class="intro container" id="pradzia" aria-labelledby="intro-title">
-      <div class="row align-items-center gy-5">
-        <div class="col-lg-7 intro-copy">
-          <h1 id="intro-title">Adomas<br> Šablovski<span>.</span></h1>
-          <h2>Dirbtinio intelekto sistemų studentas</h2>
-          <p class="intro-description">Domiuosi, kaip duomenys ir algoritmai tampa praktiškais sprendimais. Mano kryptis – dirbtinis intelektas, programavimas ir nuoseklus mokymasis.</p>
-          <div class="hero-actions"><a class="button primary" href="#studijos">Peržiūrėti CV</a><a class="text-link" href="#apie">Susipažinkime <i class="bi bi-plus" aria-hidden="true"></i></a></div>
-          <div class="location"><i class="bi bi-geo-alt" aria-hidden="true"></i> Lietuva <span class="separator"></span> Dirbtinio intelekto sistemos</div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Adomas Šablovski" />
+    <meta
+      name="description"
+      content="Adomas Šablovski – VILNIUS TECH dirbtinio intelekto sistemų studentas. Svetainės, el. prekyba, SEO, vaizdo konteksto RAG ir LLM tyrimai."
+    />
+    <meta name="theme-color" content="#116555" />
+    <title>Adomas Šablovski | DI sistemos ir žiniatinklis</title>
+    <link rel="icon" href="assets/img/favicon-as-transparent.png" type="image/png" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/custom.css" />
+    <!-- Adapted from FolioOne by BootstrapMade: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/ -->
+    <script src="assets/js/cv.js" defer></script>
+    <script src="assets/js/custom.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pereiti prie turinio</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#pradzia" aria-label="Adomas Šablovski – pradžia"
+          ><span class="brand-mark">AŠ<span>.</span></span
+          ><span>Adomas Šablovski</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navigation"
+          aria-label="Atidaryti meniu"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <nav id="navigation" aria-label="Pagrindinė navigacija">
+          <a href="#apie">Apie mane</a>
+          <a href="#studijos">Patirtis</a>
+          <a href="#darbai">Atlikti darbai</a>
+          <a href="#paslaugos">Paslaugos</a>
+          <a href="#pazanga">Pažangos lenta</a>
+          <a href="#kontaktai">Kontaktai</a>
+          <button class="print-button" type="button">
+            <i class="bi bi-download" aria-hidden="true"></i> Išsaugoti CV
+          </button>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="intro container" id="pradzia" aria-labelledby="intro-title">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 intro-copy">
+            <p class="section-label">DI sistemos · Žiniatinklio kūrimas</p>
+            <h1 id="intro-title">
+              Adomas<br />
+              Šablovski<span>.</span>
+            </h1>
+            <h2>Dirbtinio intelekto sistemų studentas</h2>
+            <p class="intro-description">
+              Kuriu svetaines ir tyrinėju kalbos modelius. Nuo įmonės svetainės bei el. parduotuvės
+              iki atsakymų apie vaizdo įrašus su RAG.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#darbai">Mano projektai</a
+              ><a class="text-link" href="#studijos">Studijos ir patirtis</a>
+            </div>
+            <div class="location">
+              <i class="bi bi-geo-alt" aria-hidden="true"></i> Lietuva
+              <span class="separator"></span> Dirbtinio intelekto sistemos
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <figure class="hero-figure">
+              <img
+                src="assets/img/ai-network.svg"
+                alt="Dirbtinio intelekto neuroninis tinklas su sujungtais duomenų apdorojimo mazgais"
+                width="960"
+                height="900"
+                fetchpriority="high"
+              />
+              <figcaption>
+                <span>Šiuo metu tyrinėju</span><strong>ROCm · RAG · Activation patching</strong>
+              </figcaption>
+            </figure>
+          </div>
         </div>
-        <div class="col-lg-5">
-          <figure class="hero-figure">
-            <img src="assets/img/ai-network.svg" alt="Dirbtinio intelekto neuroninis tinklas su sujungtais duomenų apdorojimo mazgais" width="960" height="900" fetchpriority="high">
-            <figcaption><span>Domėjimosi sritis</span><strong>Duomenys. Algoritmai. Sprendimai.</strong></figcaption>
+        <div class="intro-bottom">
+          <a href="#apie"
+            >Daugiau apie mane <i class="bi bi-chevron-down" aria-hidden="true"></i
+          ></a>
+        </div>
+      </section>
+      <section class="about-section" id="apie" aria-labelledby="about-title">
+        <div class="about-shape shape-circle" aria-hidden="true"></div>
+        <div class="about-shape shape-triangle" aria-hidden="true"></div>
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4">
+              <p class="section-label">Apie mane</p>
+              <h2 id="about-title">
+                Smalsumas.<br />
+                Logika.<br />
+                Nuoseklumas.
+              </h2>
+            </div>
+            <div class="col-lg-8 about-copy">
+              <p class="lead-copy">
+                Studijuoju dirbtinio intelekto sistemas VILNIUS TECH (VGTU). Praktikoje jungiu
+                žiniatinklio kūrimą su domėjimusi didžiaisiais kalbos modeliais.
+              </p>
+              <p>
+                Įmonei kūriau svetainę ir el. parduotuvę, taip pat dirbau su SEO. Kliento pavadinimo
+                kol kas neviešinu. Kitame projekte naudoju RAG, kad kalbos modelis galėtų atsakyti
+                pagal pateikto vaizdo įrašo kontekstą.
+              </p>
+              <p>
+                Šiuo metu domiuosi ROCm. Kartu su draugu rengiu mokslinį darbą apie lietuvių kalbos
+                linksnius didžiuosiuose kalbos modeliuose, taikydami „activation patching“. Tyrimas
+                dar vyksta.
+              </p>
+              <dl class="profile-details">
+                <div>
+                  <dt>Vieta</dt>
+                  <dd>Lietuva</dd>
+                </div>
+                <div>
+                  <dt>Studijų kryptis</dt>
+                  <dd>Dirbtinio intelekto sistemos</dd>
+                </div>
+                <div>
+                  <dt>Profesinis tikslas</dt>
+                  <dd>Praktinis DI taikymas</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="education-section container" id="studijos" aria-labelledby="education-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Patirtis</p>
+            <h2 id="education-title">Studijos ir praktinė patirtis</h2>
+          </div>
+          <span class="section-note">Tvirtas pagrindas ateities darbams.</span>
+        </div>
+        <div class="education-row">
+          <div class="period">
+            2025–2029 <span class="small-note">Numatomas studijų laikotarpis</span>
+          </div>
+          <div class="education-content">
+            <span class="category">Studijos · vyksta</span>
+            <h3>Dirbtinio intelekto sistemos</h3>
+            <p class="education-location">VILNIUS TECH (VGTU) · Lietuva</p>
+            <p>
+              Studijų darbus papildau praktiniais žiniatinklio projektais ir kalbos modelių
+              tyrinėjimu.
+            </p>
+            <div class="tags">
+              <span>Programavimas</span><span>MATLAB</span><span>Dirbtinis intelektas</span>
+            </div>
+          </div>
+        </div>
+        <div class="education-row">
+          <div class="period">Darbas su klientu</div>
+          <div class="education-content">
+            <span class="category">Praktinė patirtis</span>
+            <h3>Įmonės svetainė, el. parduotuvė ir SEO</h3>
+            <p>
+              Kūriau įmonės svetainę bei el. parduotuvę ir dirbau su optimizavimu paieškos
+              sistemoms. Kliento tapatybė ir projekto nuorodos šiuo metu neviešinamos.
+            </p>
+            <div class="tags">
+              <span>Žiniatinklis</span><span>El. prekyba</span><span>SEO</span>
+            </div>
+          </div>
+        </div>
+        <div class="education-row">
+          <div class="period">Šiuo metu</div>
+          <div class="education-content">
+            <span class="category">Bendras tyrimas · vyksta</span>
+            <h3>Lietuvių kalbos linksniai LLM</h3>
+            <p>
+              Kartu su draugu rengiu mokslinį darbą apie lietuvių kalbos linksnius didžiuosiuose
+              kalbos modeliuose. Taikome „activation patching“ metodą. Publikacija ir tyrimo išvados
+              dar nepateikiamos.
+            </p>
+            <div class="tags">
+              <span>LLM</span><span>Lietuvių kalba</span><span>Activation patching</span>
+            </div>
+          </div>
+        </div>
+        <div class="education-row" id="cv-projektas">
+          <div class="period">Savarankiškas projektas</div>
+          <div class="education-content">
+            <span class="category">Žiniatinklio kūrimas</span>
+            <h3>Asmeninė CV svetainė</h3>
+            <p>
+              Sukūriau šią svetainę pritaikydamas „FolioOne“ šabloną: sudėjau CV turinį, MATLAB
+              darbų galeriją ir paslaugų informaciją. Pritaikiau išdėstymą telefonui, pridėjau
+              suskleidžiamą meniu ir CV spausdinimą.
+            </p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </div>
+        <div class="education-row">
+          <div class="period">Laboratoriniai darbai</div>
+          <div class="education-content">
+            <span class="category">Praktinė patirtis</span>
+            <h3>Duomenų vizualizavimas su MATLAB</h3>
+            <p>
+              Laboratoriniuose darbuose kuriu funkcijų grafikus ir trimačius paviršius. Taikau
+              koordinačių tinklelius, paviršių pasukimą ir skirtingas spalvų paletes rezultatams
+              palyginti.
+            </p>
+            <a class="text-link" href="#darbai">Peržiūrėti MATLAB grafikus</a>
+          </div>
+        </div>
+      </section>
+      <section class="skills-section" id="igudziai" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Kompetencijų kryptys</p>
+              <h2 id="skills-title">Ką mokausi ir gilinu</h2>
+            </div>
+            <p class="section-note">Žinios, kurias auginu studijuodamas.</p>
+          </div>
+          <div class="row g-4 skills-grid">
+            <div class="col-md-4">
+              <article class="skill-item">
+                <i class="bi bi-window" aria-hidden="true"></i>
+                <h3>Žiniatinklis ir SEO</h3>
+                <p>
+                  Patirtis kuriant įmonės svetainę ir el. parduotuvę bei dirbant su paieškos sistemų
+                  optimizavimu.
+                </p>
+                <span>Svetainės · El. prekyba · SEO</span>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="skill-item">
+                <i class="bi bi-chat-square-text" aria-hidden="true"></i>
+                <h3>Kalbos modeliai</h3>
+                <p>
+                  Vaizdo konteksto RAG projektas ir vykstantis lietuvių kalbos linksnių tyrimas su
+                  draugu.
+                </p>
+                <span>RAG · LLM · Activation patching</span>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="skill-item">
+                <i class="bi bi-cpu" aria-hidden="true"></i>
+                <h3>Skaičiavimai ir tyrinėjimas</h3>
+                <p>
+                  MATLAB funkcijų vizualizacijos studijose ir dabartinis domėjimasis ROCm
+                  ekosistema.
+                </p>
+                <span>MATLAB · ROCm</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- LD8: paveikslai su pavadinimais, aprašymais ir alternatyviu tekstu. -->
+      <section class="portfolio-section container" id="darbai" aria-labelledby="portfolio-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Atlikti darbai</p>
+            <h2 id="portfolio-title">Nuo svetainių iki kalbos modelių</h2>
+          </div>
+          <p class="section-note">Klientų, savarankiški ir studijų projektai.</p>
+        </div>
+        <div class="selected-projects">
+          <article class="project-card">
+            <span class="category">Kliento projektas</span>
+            <h3>Įmonės skaitmeninė erdvė</h3>
+            <p>Įmonės svetainės ir el. parduotuvės kūrimas, SEO darbai.</p>
+            <div class="tags"><span>Svetainė</span><span>El. parduotuvė</span><span>SEO</span></div>
+            <p class="project-disclosure">
+              Kliento pavadinimas konfidencialus. Viešos peržiūros kol kas nėra.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="category">DI projektas</span>
+            <h3>Pokalbis apie vaizdo įrašą</h3>
+            <p>RAG projektas, kuriame LLM atsako remdamasis pateikto vaizdo įrašo kontekstu.</p>
+            <div
+              class="rag-flow"
+              aria-label="Vaizdo kontekstas, informacijos paieška, LLM atsakymas"
+            >
+              <span>Vaizdo kontekstas</span><span>Paieška</span><span>LLM atsakymas</span>
+            </div>
+            <p class="project-disclosure">
+              Projekto aprašymas; vieša demonstracija dar nepateikta.
+            </p>
+          </article>
+          <article class="project-card">
+            <span class="category">Tyrimas · vyksta</span>
+            <h3>Kaip LLM apdoroja linksnius?</h3>
+            <p>
+              Su draugu rengiamas mokslinis darbas apie lietuvių kalbos linksnius, naudojant
+              „activation patching“.
+            </p>
+            <div class="tags"><span>LLM interpretavimas</span><span>Lietuvių kalba</span></div>
+            <p class="project-disclosure">Darbas rengiamas; galutinių rezultatų dar nėra.</p>
+          </article>
+        </div>
+        <div class="section-heading matlab-heading">
+          <div>
+            <p class="section-label">Studijų darbai · MATLAB LD4, 9 variantas</p>
+            <h3>Funkcijų vizualizavimas</h3>
+          </div>
+        </div>
+        <div class="project-summary">
+          <p>
+            <strong>Užduotis.</strong> Pavaizduoti matematines funkcijas trimatėje erdvėje ir
+            palyginti jų pateikimo būdus.
+          </p>
+          <p>
+            <strong>Mano darbas.</strong> Sudariau koordinačių tinklelius, apskaičiavau paviršių
+            reikšmes, pritaikiau pasukimus ir spalvų paletes. Žemiau – trys rezultatai, rodantys
+            mano darbo su MATLAB patirtį.
+          </p>
+          <p class="project-help">Paspauskite grafiką, kad peržiūrėtumėte jį visu dydžiu.</p>
+        </div>
+        <div class="portfolio-grid">
+          <figure>
+            <a href="assets/img/LD4_required_a.png"
+              ><img
+                src="assets/img/LD4_required_a.png"
+                alt="Funkcijos z = sin(x² + y²) trimatis paviršius, pasuktas po 15 laipsnių apie x ir y ašis"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              <h3>Sinuso funkcijos paviršius</h3>
+              <p>
+                Funkcija z = sin(x² + y²) pavaizduota naudojant 200 × 200 taškų tinklelį. Paviršius
+                pasuktas po 15° apie x ir y ašis, o spalva žymi pradinę funkcijos reikšmę.
+              </p>
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="assets/img/LD4_required_b.png"
+              ><img
+                src="assets/img/LD4_required_b.png"
+                alt="Eksponentinės funkcijos z = exp(x² + y²) paviršius, pasuktas po 20 laipsnių apie x ir y ašis"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              <h3>Eksponentinės funkcijos paviršius</h3>
+              <p>
+                Funkcijos z = e<sup>r²</sup>, kur r = √(x² + y²), grafikas. Paviršius pasuktas po
+                20° apie x ir y ašis, reikšmės išryškintos „turbo“ spalvų palete.
+              </p>
+            </figcaption>
+          </figure>
+          <figure class="portfolio-wide">
+            <a href="assets/img/LD4_additional.png"
+              ><img
+                src="assets/img/LD4_additional.png"
+                alt="Trys to paties paraboloido z = 1 − (x² + y²) grafikai su parula, turbo ir hot spalvų paletėmis"
+                loading="lazy"
+            /></a>
+            <figcaption>
+              <h3>Spalvų palečių palyginimas</h3>
+              <p>
+                Tas pats paviršius z = 1 − (x² + y²) pavaizduotas naudojant „parula“, „turbo“ ir
+                „hot“ paletes. Vienodos ašių ribos leidžia palyginti, kaip spalvos keičia grafiko
+                suvokimą.
+              </p>
+            </figcaption>
           </figure>
         </div>
-      </div>
-      <div class="intro-bottom"><a href="#apie">Daugiau apie mane <i class="bi bi-chevron-down" aria-hidden="true"></i></a></div>
-    </section>
-    <section class="about-section" id="apie" aria-labelledby="about-title">
-      <div class="container"><div class="row gy-4">
-        <div class="col-lg-4"><p class="section-label">Apie mane</p><h2 id="about-title">Smalsumas.<br> Logika.<br> Nuoseklumas.</h2></div>
-        <div class="col-lg-8 about-copy">
-          <p class="lead-copy">Esu Adomas Šablovski. Studijuoju dirbtinio intelekto sistemas ir siekiu suprasti ne tik tai, kaip veikia technologijos, bet ir kaip jas taikyti prasmingai.</p>
-          <p>Mane domina duomenų analizė, mašininis mokymasis ir programinių sistemų kūrimas. Mokydamasis vertinu aiškią problemos formuluotę, patikimus duomenis ir suprantamai pateiktus rezultatus.</p>
-          <p>Man svarbus atsakingas požiūris į dirbtinį intelektą: gebėti įvertinti modelio ribotumus, tikrinti jo atsakymus ir paaiškinti priimtus sprendimus.</p>
-          <dl class="profile-details"><div><dt>Vieta</dt><dd>Lietuva</dd></div><div><dt>Studijų kryptis</dt><dd>Dirbtinio intelekto sistemos</dd></div><div><dt>Profesinis tikslas</dt><dd>Praktinis DI taikymas</dd></div></dl>
+      </section>
+      <section class="services-section" id="paslaugos" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Paslaugos</p>
+              <h2 id="services-title">Kuo galiu padėti</h2>
+            </div>
+            <p class="section-note">
+              Paslaugų pavyzdžiai. Kainos mokomosios, nėra komercinis pasiūlymas.
+            </p>
+          </div>
+          <div class="service-decoration" aria-hidden="true">
+            <span class="css-loader"></span><span>Idėja. Kūrimas. Patikra.</span>
+          </div>
+          <!-- 4 eilutės (antraštė ir 3 įrašai), 3 stulpeliai. -->
+          <table class="services-table">
+            <caption>
+              Paslaugų aprašymai ir kainos
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Paslauga</th>
+                <th scope="col">Aprašymas</th>
+                <th scope="col">Kaina</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Tinklalapio kūrimas</th>
+                <td>
+                  Asmeninė svetainė su prisitaikančiu išdėstymu ir patogia navigacija.
+                  <a href="#cv-projektas">Pavyzdys – šis CV</a>.
+                </td>
+                <td>100 Eur</td>
+              </tr>
+              <tr>
+                <th scope="row">Duomenų vizualizavimas</th>
+                <td>
+                  Funkcijų ir duomenų grafikai su aiškiomis ašimis, spalvomis ir paaiškinimais.
+                  <a href="#darbai">Mano MATLAB darbai</a>.
+                </td>
+                <td>40 Eur</td>
+              </tr>
+              <tr>
+                <th scope="row">Svetainės turinio atnaujinimas</th>
+                <td>
+                  Tekstų, paveikslų, vaizdo ir garso įrašų įkėlimas su lankytojui patogiais
+                  valdikliais. <a href="#turinio-pavyzdys">Peržiūrėti medijos pateikimą</a>.
+                </td>
+                <td>30 Eur</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="service-lists">
+            <div>
+              <h3>Ką naudoju darbui</h3>
+              <ul>
+                <li>
+                  HTML – svetainės turiniui:
+                  <ul>
+                    <li>Semantinės žymės ir lentelės</li>
+                    <li>Paveikslai, vaizdo ir garso įrašai</li>
+                  </ul>
+                </li>
+                <li>CSS – išvaizdai ir prisitaikančiam išdėstymui</li>
+                <li>MATLAB – skaičiavimams ir grafikams</li>
+              </ul>
+              <details class="learning-resource">
+                <summary>Apie svetainių technologijų pasirinkimą</summary>
+                <p>
+                  HTML ir CSS pakanka tokiai CV svetainei. Didesniems projektams gali reikėti kitų
+                  įrankių – šiame Tom Shaw vaizdo įraše aptariami žiniatinklio kūrimo technologijų
+                  deriniai.
+                </p>
+                <template>
+                  <iframe
+                    src="https://www.youtube.com/embed/BoUVIhtqjAw?playsinline=1"
+                    title="Tom Shaw: The Best Tech Stack for Web Development in 2025"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                      web-share;
+                    "
+                    allowfullscreen
+                  ></iframe>
+                </template>
+                <p class="media-credit">
+                  <a
+                    href="https://www.youtube.com/watch?v=BoUVIhtqjAw"
+                    target="_blank"
+                    rel="noopener"
+                    >Žiūrėti „YouTube“</a
+                  >
+                  · Tom Shaw, 2025 m.
+                </p>
+              </details>
+            </div>
+            <div>
+              <h3>Tinklalapio kūrimo etapai</h3>
+              <ol>
+                <li>Aptarti poreikius ir suplanuoti svetainės turinį.</li>
+                <li>Sukurti HTML struktūrą ir pritaikyti CSS stilius.</li>
+                <li>Patikrinti svetainę kompiuteryje bei telefone ir paruošti publikavimui.</li>
+              </ol>
+            </div>
+          </div>
+          <!-- LD8 papildoma dalis: video, iframe ir audio. -->
+          <details class="content-demo" id="turinio-pavyzdys">
+            <summary>Turinio atnaujinimas: vaizdo ir garso pateikimas</summary>
+            <p>
+              Į svetainę galiu įkelti pristatomąjį vaizdo įrašą ar garso takelį. Čia galite
+              išbandyti grotuvus: paleisti, pristabdyti, keisti garsumą ir pasirinkti įrašo vietą.
+              Naudojami kitų autorių įrašai, o mano darbas – jų pateikimas šiame puslapyje.
+            </p>
+            <div class="media-grid">
+              <figure>
+                <h4>Pristatomasis vaizdo įrašas</h4>
+                <video
+                  controls
+                  preload="metadata"
+                  playsinline
+                  aria-label="Programavimas: žmogus rašo kompiuterio klaviatūra"
+                >
+                  <source src="assets/media/typing.mp4" type="video/mp4" />
+                  Jūsų naršyklė nepalaiko vaizdo įrašų.
+                  <a href="assets/media/typing.mp4">Atsisiųsti įrašą</a>.
+                </video>
+                <figcaption>
+                  Programavimo tematikos klipas paslaugų pristatymui. Vaizdo autorius:
+                  <a
+                    href="https://www.pexels.com/video/person-is-typing-using-computer-keyboard-7534244/"
+                    >Mikhail Nilov / Pexels</a
+                  >.
+                </figcaption>
+              </figure>
+              <figure class="audio-example">
+                <h4>Garso takelio perklausa</h4>
+                <p>
+                  Garso grotuvas leidžia perklausyti įrašą jo neatsisiunčiant. Šiame pavyzdyje –
+                  minutės laikrodžio tiksėjimas, tinkamas laikmačio ar laiko temos turiniui.
+                </p>
+                <audio
+                  controls
+                  preload="metadata"
+                  aria-label="Vienos minutės kvarcinio laikrodžio tiksėjimas"
+                >
+                  <source src="assets/media/clock-ticking.mp3" type="audio/mpeg" />
+                  Jūsų naršyklė nepalaiko garso įrašų.
+                  <a href="assets/media/clock-ticking.mp3">Atsisiųsti įrašą</a>.
+                </audio>
+                <figcaption>
+                  Vienos minutės garso efektas.
+                  <a
+                    href="https://pixabay.com/sound-effects/quartz-clock-ticking-one-minute-253102/"
+                    >spinopel / Pixabay</a
+                  >.
+                </figcaption>
+              </figure>
+            </div>
+          </details>
         </div>
-      </div></div>
-    </section>
-    <section class="education-section container" id="studijos" aria-labelledby="education-title">
-      <div class="section-heading"><div><p class="section-label">Gyvenimo aprašymas</p><h2 id="education-title">Studijos ir tobulėjimas</h2></div><span class="section-note">Tvirtas pagrindas ateities darbams.</span></div>
-      <div class="education-row"><div class="period"><span class="status-dot"></span> Šiuo metu</div><div class="education-content"><span class="category">Studijos</span><h3>Dirbtinio intelekto sistemos</h3><p class="education-location">Lietuva</p><p>Gilinu žinias apie programavimą, duomenų apdorojimą ir dirbtinio intelekto metodus. Siekiu susieti teoriją su praktinėmis užduotimis ir savarankišku problemų sprendimu.</p><div class="tags"><span>Programavimas</span><span>Duomenų analizė</span><span>Dirbtinis intelektas</span></div></div></div>
-      <div class="education-row"><div class="period">Savarankiškas mokymasis</div><div class="education-content"><span class="category">Tobulėjimo kryptis</span><h3>Nuo idėjos iki veikiančio sprendimo</h3><p>Mokausi skaidyti užduotis į mažesnius etapus, rašyti aiškų kodą, tikrinti rezultatus ir dokumentuoti savo darbą. Šis CV tinklalapis – praktinis HTML, CSS ir JavaScript taikymo pavyzdys.</p><a class="text-link" href="#igudziai">Mano mokymosi sritys <i class="bi bi-plus" aria-hidden="true"></i></a></div></div>
-    </section>
-    <section class="skills-section" id="igudziai" aria-labelledby="skills-title"><div class="container">
-      <div class="section-heading"><div><p class="section-label">Kompetencijų kryptys</p><h2 id="skills-title">Ką mokausi ir gilinu</h2></div><p class="section-note">Žinios, kurias auginu studijuodamas.</p></div>
-      <div class="row g-4 skills-grid">
-        <div class="col-md-4"><article class="skill-item"><i class="bi bi-code-slash" aria-hidden="true"></i><h3>Programavimas</h3><p>Algoritminis mąstymas, aiški kodo struktūra ir problemų sprendimas žingsnis po žingsnio.</p><span>Algoritmai · Programų logika</span></article></div>
-        <div class="col-md-4"><article class="skill-item"><i class="bi bi-bar-chart" aria-hidden="true"></i><h3>Duomenys ir DI</h3><p>Duomenų paruošimas, dėsningumų paieška ir kritiškas modelių rezultatų vertinimas.</p><span>Analizė · Mašininis mokymasis</span></article></div>
-        <div class="col-md-4"><article class="skill-item"><i class="bi bi-window" aria-hidden="true"></i><h3>Žiniatinklio pagrindai</h3><p>Semantinis turinys, prisitaikantis dizainas ir paprastos, patogios sąveikos naršyklėje.</p><span>HTML · CSS · JavaScript</span></article></div>
+      </section>
+      <section class="progress-section container" id="pazanga" aria-labelledby="progress-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">Interaktyvus projektas</p>
+            <h2 id="progress-title">Mokymosi pažangos lenta</h2>
+          </div>
+          <p class="section-note">Išbandykite: pakeiskite kortelės būseną ir stebėkite pažangą.</p>
+        </div>
+        <p class="demo-note">
+          Tai interaktyvi demonstracija su mano interesų temomis. XP ir rangai yra žaidybiniai; jie
+          nevertina mano profesinės kvalifikacijos. Jūsų pakeitimai išsaugomi tik šioje naršyklėje.
+        </p>
+        <noscript
+          ><p>
+            Pažangos lentai ir kontaktų formos demonstracijai reikia įjungti JavaScript.
+          </p></noscript
+        >
+        <div class="progress-summary">
+          <img
+            id="level-avatar"
+            src="assets/img/level-1.svg"
+            alt="Mokymosi personažas, 1 lygis"
+            width="100"
+            height="106"
+          />
+          <div class="level-info">
+            <p class="section-label">Jūsų demonstracijos pažanga</p>
+            <h3 id="rank-label">1 lygis · Pradedantysis</h3>
+            <p id="xp-label">0 XP</p>
+            <div
+              class="xp-track"
+              id="xp-progress"
+              role="progressbar"
+              aria-label="Pažanga iki kito lygio"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
+              <span id="xp-fill"></span>
+            </div>
+            <p id="next-level" class="small-note">Iki kito lygio: 50 XP</p>
+          </div>
+          <dl class="board-stats">
+            <div>
+              <dt>Įgūdžiai</dt>
+              <dd id="skill-count">8</dd>
+            </div>
+            <div>
+              <dt>Atlikta</dt>
+              <dd id="done-count">0</dd>
+            </div>
+            <div>
+              <dt>Baigta</dt>
+              <dd id="done-percent">0%</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="kanban-board" id="skill-board"></div>
+        <div class="achievement-grid" id="achievements" aria-label="Pasiekimai"></div>
+        <div class="board-footer">
+          <button type="button" class="button secondary" id="reset-progress">
+            Atkurti pradinę lentą
+          </button>
+          <p id="storage-status" class="small-note" role="status"></p>
+        </div>
+        <p class="visually-hidden" id="board-announcement" role="status" aria-live="polite"></p>
+      </section>
+      <section class="contact-section" id="kontaktai" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Kontaktai ir atsiliepimas</p>
+              <h2 id="contact-title">Kaip vertinate šią svetainę?</h2>
+            </div>
+            <p class="section-note">Formos demonstracija su momentine patikra.</p>
+          </div>
+          <p class="demo-note" id="form-notice">
+            Ši forma nesiunčia žinutės Adomui. Duomenys parodomi tik šiame puslapyje ir naršyklės
+            konsolėje; jie neišsaugomi. Išbandymui naudokite išgalvotus kontaktinius duomenis. Visi
+            laukai privalomi.
+          </p>
+          <form id="feedback-form" novalidate aria-describedby="form-notice">
+            <div class="form-grid">
+              <div class="field">
+                <label for="first-name">Vardas</label
+                ><input
+                  id="first-name"
+                  name="firstName"
+                  autocomplete="given-name"
+                  required
+                  maxlength="60"
+                  aria-describedby="first-name-error"
+                /><span class="field-error" id="first-name-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="last-name">Pavardė</label
+                ><input
+                  id="last-name"
+                  name="lastName"
+                  autocomplete="family-name"
+                  required
+                  maxlength="60"
+                  aria-describedby="last-name-error"
+                /><span class="field-error" id="last-name-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="email">El. paštas</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="120"
+                  aria-describedby="email-error"
+                /><span class="field-error" id="email-error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="phone">Telefono numeris</label
+                ><input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  autocomplete="tel"
+                  placeholder="+370 6xx xxxxx"
+                  maxlength="14"
+                  required
+                  aria-describedby="phone-help phone-error"
+                /><span class="small-note" id="phone-help"
+                  >Įrašykite 8 skaitmenis, pradedant 6. +370 pridedamas automatiškai.</span
+                ><span class="field-error" id="phone-error" aria-live="polite"></span>
+              </div>
+              <div class="field full-width">
+                <label for="address">Adresas</label
+                ><input
+                  id="address"
+                  name="address"
+                  autocomplete="street-address"
+                  required
+                  maxlength="200"
+                  aria-describedby="address-error"
+                /><span class="field-error" id="address-error" aria-live="polite"></span>
+              </div>
+            </div>
+            <fieldset>
+              <legend>Jūsų įvertinimas <span>(1 – žemiausias, 10 – aukščiausias)</span></legend>
+              <div class="rating-grid">
+                <div class="field">
+                  <label for="clarity">Ar aiškiai pateikta informacija?</label
+                  ><input
+                    id="clarity"
+                    name="clarity"
+                    type="number"
+                    min="1"
+                    max="10"
+                    step="1"
+                    required
+                    aria-describedby="clarity-error"
+                  /><span class="field-error" id="clarity-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="design">Kaip vertinate dizainą?</label
+                  ><input
+                    id="design"
+                    name="design"
+                    type="number"
+                    min="1"
+                    max="10"
+                    step="1"
+                    required
+                    aria-describedby="design-error"
+                  /><span class="field-error" id="design-error" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="usability">Ar patogu naudotis svetaine?</label
+                  ><input
+                    id="usability"
+                    name="usability"
+                    type="number"
+                    min="1"
+                    max="10"
+                    step="1"
+                    required
+                    aria-describedby="usability-error"
+                  /><span class="field-error" id="usability-error" aria-live="polite"></span>
+                </div>
+              </div>
+            </fieldset>
+            <div class="form-actions">
+              <button class="button primary" type="submit" id="submit-feedback" disabled>
+                Siųsti</button
+              ><button class="button secondary" type="reset">Išvalyti</button
+              ><span class="small-note">„Siųsti“ parodo vietinę suvestinę.</span>
+            </div>
+            <div id="form-result" class="form-result" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+      <section class="cv-section container" aria-label="CV išsaugojimas">
+        <div>
+          <h2>Mano CV – vienoje vietoje.</h2>
+          <p>Peržiūrėkite internete arba išsaugokite PDF formatu.</p>
+        </div>
+        <button class="button primary print-button" type="button">
+          <i class="bi bi-download" aria-hidden="true"></i> Išsaugoti CV
+        </button>
+        <p class="print-help">
+          Atsidariusiame spausdinimo lange pasirinkite „Išsaugoti kaip PDF“. Spausdinamas CV ir
+          projektai, be interaktyvių demonstracijų.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <strong>Adomas Šablovski<span>.</span></strong>
+          <p>Dirbtinio intelekto sistemos · Lietuva</p>
+        </div>
+        <div class="footer-meta">
+          <span>© 2026 Adomas Šablovski</span
+          ><span
+            >Šablonas: <a href="https://bootstrapmade.com/">BootstrapMade</a> ·
+            <a href="https://bootstrapmade.com/tools/">DevTools</a></span
+          >
+        </div>
       </div>
-    </div></section>
-    <section class="cv-section container" aria-label="CV išsaugojimas"><div><h2>Mano CV – vienoje vietoje.</h2><p>Peržiūrėkite internete arba išsaugokite PDF formatu.</p></div><button class="button primary print-button" type="button"><i class="bi bi-download" aria-hidden="true"></i> Išsaugoti CV</button><p class="print-help">Atsidariusiame spausdinimo lange pasirinkite „Išsaugoti kaip PDF“.</p></section>
-  </main>
-  <footer><div class="container footer-inner"><div><strong>Adomas Šablovski<span>.</span></strong><p>Dirbtinio intelekto sistemos · Lietuva</p></div><div class="footer-meta"><span>© 2026 Adomas Šablovski</span><span>Šablonas: <a href="https://bootstrapmade.com/">BootstrapMade</a> · <a href="https://bootstrapmade.com/tools/">DevTools</a></span></div></div></footer>
-</body>
+    </footer>
+  </body>
 </html>
-
-
-
-
